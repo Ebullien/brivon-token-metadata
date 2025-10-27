@@ -1,0 +1,31 @@
+{
+  "name": "Brivon",
+  "symbol": "BRV",
+  "description": "Brivon (BRV) is a Solana-based utility token powering decentralized innovation and digital empowerment.",
+  "image":"https://raw.githubusercontent.com/Ebullien/brivon-token-metadata/main/brivon.png",
+  "attributes": [
+    {
+      "trait_type": "Blockchain",
+      "value": "Solana"
+    },
+    {
+      "trait_type": "Token Type",
+      "value": "Utility"
+    },
+    {
+      "trait_type": "Total Supply",
+      "value": "1,000,000,000 BRV"
+    }
+  ],
+  "creator": {
+    "name": "Ebullient",
+    "address": "YdQGbb6VqZVVRpBrgYzSVuqACfu7LPkTU4Q31QfSGm2"
+},
+  "extensions": {
+    "website": "https://github.com/Ebullien",
+    "twitter": "https://x.com/brivonsol",
+    "telegram": https://t.me/brivonsol"",
+    "github": ""
+  }
+}
+
